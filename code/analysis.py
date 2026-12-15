@@ -390,21 +390,21 @@ for var in ['familarity']:
 
 # group_sizes = filtered_data['Gender'].value_counts().reindex(['Male', 'Female'])
 
-# # 分组计算均值和标准差，确保按照指定顺序
+# # Compute group means and standard deviations in the specified gender order.
 # grouped = filtered_data.groupby('Gender')[['Self-Subjective', 'Self-Objective']].agg(['mean', 'std']).reindex(['Male', 'Female'])
 # positions = range(len(grouped.index))
-# # 绘图
+# # Set up the plot.
 # fig, ax = plt.subplots(figsize=(8, 6))
 
-# # 绘制 Self-Subjective
+# # Plot Self-Subjective scores.
 # ax.errorbar(positions, grouped[('Self-Subjective', 'mean')], yerr=grouped[('Self-Subjective', 'std')],
 #              fmt='o', capsize=5, label='Self-Subjective', linestyle='-', color='blue')
 
-# # 绘制 Self-Objective
+# # Plot Self-Objective scores.
 # ax.errorbar(positions, grouped[('Self-Objective', 'mean')], yerr=grouped[('Self-Objective', 'std')],
 #              fmt='^', capsize=5, label='Self-Objective', linestyle='--', color='green')
 
-# # 设置图表细节
+# # Format the axes and labels.
 # ax.set_xticks(positions)
 # # ax.set_xticklabels(grouped.index)
 # ax.set_title('Mean ± STD of Self-Subjective and Self-Objective by Gender')

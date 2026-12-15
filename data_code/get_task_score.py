@@ -24,11 +24,11 @@ def find_score(text):
 
 import pandas as pd
 
-# 载入Excel文件
+# Load the Excel workbook.
 file_path = 'data/Task Statements.xlsx'
 df = pd.read_excel(file_path)
 years = ["1 year", "5 years", "10 years", "20 years"]
-# 假设Excel文件中的列名为 "task id" 和 "task"
+# The worksheet must contain "Task ID" and "Task" columns.
 model_name = "gpt-4-turbo"
 MAX_RETRY = 10
 out = []
