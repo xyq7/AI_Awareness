@@ -27,7 +27,7 @@ BASE_EDU = "High school or less"
 
 TREAT_AGE_ZERO_AS_MISSING = True
 
-# US population targets (your provided proportions)
+# Target U.S. population shares by race and ethnicity
 US_CENSUS_RACE_PROP = {
     "White": 0.575,                          # White alone, non-Hispanic
     "Hispanic\nor Latino": 0.200,            # Hispanic or Latino
@@ -187,7 +187,7 @@ def main():
     df = df.dropna(subset=["Self_Objective", "Self_Subjective", "Age_z"])
     df = debug_counts(df, "Final analytic sample (pre-weight)")
 
-    # ===== Race post-stratification weights based on your provided proportions =====
+    # ===== Post-stratification weights by race and ethnicity =====
     # sample proportions in analytic sample
     sample_race_prop = df["Race"].value_counts(normalize=True).to_dict()
 

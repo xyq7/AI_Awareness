@@ -28,7 +28,7 @@ BASE_EDU = "High school or less"
 
 TREAT_AGE_ZERO_AS_MISSING = True
 
-# US population targets (your provided proportions)
+# Target U.S. population shares by race and ethnicity
 US_CENSUS_RACE_PROP = {
     "White": 0.575,
     "Hispanic\nor Latino": 0.200,
